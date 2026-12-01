@@ -1,8 +1,21 @@
 [
   {
+    "titleZh": "一起去洛杉矶旅行",
+    "title": "Visit Los Angeles together",
+    "category": "Travel",
+    "done": true,
+    "date": "2026-11-27 – 2026-11-29"
+  },
+  {
+    "titleZh": "一起看帝王蝶",
     "title": "See monarch butterflies together",
     "category": "Nature",
-    "done": false,
-    "note": ""
+    "done": false
+  },
+  {
+    "titleZh": "一起去夏威夷旅游",
+    "title": "Travel to Hawaii together",
+    "category": "Travel",
+    "done": false
   }
 ]
