@@ -9,11 +9,11 @@
     "journalEn": "Getty Center, Little Tokyo, USC Hotel, and downtown Los Angeles."
   },
   {
-    "titleZh": "里诺热气球节之旅",
-    "title": "Visit the Great Reno Balloon Race",
+    "titleZh": "里诺热气球节之旅（因天气取消）",
+    "title": "Great Reno Balloon Race Trip (Event Canceled Due to Weather)",
     "date": "2026-09-12 – 2026-09-14",
-    "journalZh": "里诺热气球节、Rancho San Rafael 区域公园、Circus Circus Reno。",
-    "journalEn": "The Great Reno Balloon Race, Rancho San Rafael Regional Park, and Circus Circus Reno.",
+    "journalZh": "前往里诺参加热气球节，但当天活动因天气取消。旅行记录：Rancho San Rafael 区域公园、Circus Circus Reno。",
+    "journalEn": "Traveled to Reno for the Great Reno Balloon Race, but the event that day was canceled due to weather. Trip records: Rancho San Rafael Regional Park and Circus Circus Reno.",
     "map": [
       -119.825,
       39.548,
@@ -22,23 +22,25 @@
       "Rancho San Rafael Regional Park, Reno, Nevada, USA"
     ],
     "category": "Travel",
-    "done": true
+    "done": true,
+    "id": "Visit the Great Reno Balloon Race"
   },
   {
-    "titleZh": "奇科之旅",
-    "title": "Visit Chico",
+    "titleZh": "奇科州立大学之旅",
+    "title": "Visit Chico State University",
     "date": "2026-07-10 – 2026-07-12",
-    "journalZh": "奇科、Hampton Inn & Suites Chico；后续还有几次在奇科的共同活动。",
-    "journalEn": "Chico and Hampton Inn & Suites Chico, with several other shared activities in Chico later.",
+    "journalZh": "参观奇科州立大学（本科母校），入住 Hampton Inn & Suites Chico。后续还有几次在奇科的共同活动。",
+    "journalEn": "Visit to Chico State University (undergraduate alma mater), with a stay at Hampton Inn & Suites Chico. Several other shared activities in Chico followed.",
     "map": [
-      -121.8375,
-      39.7285,
-      "奇科",
-      "Chico",
-      "Chico, California, USA"
+      -121.844381,
+      39.729319,
+      "奇科州立大学",
+      "Chico State University",
+      "California State University, Chico, USA"
     ],
     "category": "Travel",
-    "done": true
+    "done": true,
+    "id": "Visit Chico"
   },
   {
     "titleZh": "中国之旅",
