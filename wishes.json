@@ -4,7 +4,105 @@
     "title": "Visit Los Angeles",
     "category": "Travel",
     "done": true,
-    "date": "2026-11-27 – 2026-11-29"
+    "date": "2026-11-27 – 2026-11-30",
+    "journalZh": "盖蒂中心、小东京、南加州大学酒店、洛杉矶市区。",
+    "journalEn": "Getty Center, Little Tokyo, USC Hotel, and downtown Los Angeles."
+  },
+  {
+    "titleZh": "里诺热气球节之旅",
+    "title": "Visit the Great Reno Balloon Race",
+    "date": "2026-09-12 – 2026-09-14",
+    "journalZh": "里诺热气球节、Rancho San Rafael 区域公园、Circus Circus Reno。",
+    "journalEn": "The Great Reno Balloon Race, Rancho San Rafael Regional Park, and Circus Circus Reno.",
+    "map": [
+      -119.825,
+      39.548,
+      "里诺",
+      "Reno",
+      "Rancho San Rafael Regional Park, Reno, Nevada, USA"
+    ],
+    "category": "Travel",
+    "done": true
+  },
+  {
+    "titleZh": "奇科之旅",
+    "title": "Visit Chico",
+    "date": "2026-07-10 – 2026-07-12",
+    "journalZh": "奇科、Hampton Inn & Suites Chico；后续还有几次在奇科的共同活动。",
+    "journalEn": "Chico and Hampton Inn & Suites Chico, with several other shared activities in Chico later.",
+    "map": [
+      -121.8375,
+      39.7285,
+      "奇科",
+      "Chico",
+      "Chico, California, USA"
+    ],
+    "category": "Travel",
+    "done": true
+  },
+  {
+    "titleZh": "中国之旅",
+    "title": "Travel to China",
+    "date": "2026-05-21 – 2026-06-03",
+    "journalZh": "上海；5月24日：泰州乔园；5月26日：南京路步行街、人民广场；5月31日：朱家角古镇；其他上海活动。",
+    "journalEn": "Shanghai; May 24: Qiao Garden, Taizhou, Jiangsu; May 26: Nanjing Road Pedestrian Street and People's Square; May 31: Zhujiajiao Ancient Town; other activities in Shanghai.",
+    "map": [
+      121.4737,
+      31.2304,
+      "上海，中国",
+      "Shanghai, China",
+      "Shanghai, China"
+    ],
+    "category": "Travel",
+    "done": true
+  },
+  {
+    "titleZh": "伯克利一日游",
+    "title": "Visit Berkeley",
+    "date": "2026-05-16",
+    "journalZh": "参观加州大学伯克利分校，与朋友同行，途中在 Galt 吃午饭。",
+    "journalEn": "Visit to UC Berkeley with friends, with a lunch stop in Galt.",
+    "map": [
+      -122.2585,
+      37.8719,
+      "伯克利",
+      "Berkeley",
+      "University of California, Berkeley, USA"
+    ],
+    "category": "Travel",
+    "done": true
+  },
+  {
+    "titleZh": "缪尔森林国家纪念区",
+    "title": "Visit Muir Woods National Monument",
+    "date": "2026-03-20 – 2026-03-21",
+    "journalZh": "缪尔森林国家纪念区、加州米尔谷。",
+    "journalEn": "Muir Woods National Monument and Mill Valley, California.",
+    "map": [
+      -122.57,
+      37.897,
+      "缪尔森林",
+      "Muir Woods",
+      "Muir Woods National Monument, California, USA"
+    ],
+    "category": "Travel",
+    "done": true
+  },
+  {
+    "titleZh": "Slice O'Heaven 农场",
+    "title": "Visit Slice O'Heaven Ranch",
+    "date": "2026-03-01",
+    "journalZh": "加州 Herald 的 Slice O'Heaven Ranch 农场。",
+    "journalEn": "Slice O'Heaven Ranch in Herald, California.",
+    "map": [
+      -121.244,
+      38.294,
+      "农场",
+      "Slice O'Heaven Ranch",
+      "Slice O'Heaven Ranch, Herald, California, USA"
+    ],
+    "category": "Travel",
+    "done": true
   },
   {
     "titleZh": "看帝王蝶",
