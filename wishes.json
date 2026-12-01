@@ -1,44 +1,44 @@
 [
   {
-    "titleZh": "一起去洛杉矶旅行",
-    "title": "Visit Los Angeles together",
+    "titleZh": "去洛杉矶旅行",
+    "title": "Visit Los Angeles",
     "category": "Travel",
     "done": true,
     "date": "2026-11-27 – 2026-11-29"
   },
   {
-    "titleZh": "一起看帝王蝶",
-    "title": "See monarch butterflies together",
+    "titleZh": "看帝王蝶",
+    "title": "See monarch butterflies",
     "category": "Nature",
     "done": false
   },
   {
-    "titleZh": "一起去夏威夷旅游",
-    "title": "Travel to Hawaii together",
+    "titleZh": "去夏威夷旅游",
+    "title": "Travel to Hawaii",
     "category": "Travel",
     "done": false
   },
   {
-    "titleZh": "一起去欧洲旅游",
-    "title": "Travel to Europe together",
+    "titleZh": "去欧洲旅游",
+    "title": "Travel to Europe",
     "category": "Travel",
     "done": false
   },
   {
-    "titleZh": "一起坐邮轮",
-    "title": "Go on a cruise together",
+    "titleZh": "坐邮轮",
+    "title": "Go on a cruise",
     "category": "Travel",
     "done": false
   },
   {
-    "titleZh": "一起去阿拉斯加旅游",
-    "title": "Travel to Alaska together",
+    "titleZh": "去阿拉斯加旅游",
+    "title": "Travel to Alaska",
     "category": "Travel",
     "done": false
   },
   {
-    "titleZh": "一起去日本旅游",
-    "title": "Travel to Japan together",
+    "titleZh": "去日本旅游",
+    "title": "Travel to Japan",
     "category": "Travel",
     "done": false
   }
