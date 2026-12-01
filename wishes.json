@@ -141,5 +141,13 @@
     "title": "Travel to Japan",
     "category": "Travel",
     "done": false
+  },
+  {
+    "titleZh": "拍摄视频访谈节目",
+    "title": "Create a video interview series",
+    "category": "Experiences",
+    "done": false,
+    "noteZh": "2027 年计划",
+    "note": "2027 goal"
   }
 ]
