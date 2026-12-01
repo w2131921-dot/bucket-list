@@ -17,5 +17,29 @@
     "title": "Travel to Hawaii together",
     "category": "Travel",
     "done": false
+  },
+  {
+    "titleZh": "一起去欧洲旅游",
+    "title": "Travel to Europe together",
+    "category": "Travel",
+    "done": false
+  },
+  {
+    "titleZh": "一起坐邮轮",
+    "title": "Go on a cruise together",
+    "category": "Travel",
+    "done": false
+  },
+  {
+    "titleZh": "一起去阿拉斯加旅游",
+    "title": "Travel to Alaska together",
+    "category": "Travel",
+    "done": false
+  },
+  {
+    "titleZh": "一起去日本旅游",
+    "title": "Travel to Japan together",
+    "category": "Travel",
+    "done": false
   }
 ]
