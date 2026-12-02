@@ -43,6 +43,15 @@
     "id": "Visit Chico"
   },
   {
+    "titleZh": "水灯节",
+    "title": "Water Lantern Festival",
+    "date": "2026-06-20",
+    "journalZh": "在加州 Elverta 的 Gibson Ranch Regional Park 参加水灯节。",
+    "journalEn": "Water Lantern Festival at Gibson Ranch Regional Park in Elverta, California.",
+    "category": "Experiences",
+    "done": true
+  },
+  {
     "titleZh": "中国之旅",
     "title": "Travel to China",
     "date": "2026-05-21 – 2026-06-03",
@@ -104,6 +113,15 @@
       "Slice O'Heaven Ranch, Herald, California, USA"
     ],
     "category": "Travel",
+    "done": true
+  },
+  {
+    "titleZh": "六旗探索王国",
+    "title": "Visit Six Flags Discovery Kingdom",
+    "date": "2025-12-28",
+    "journalZh": "加州 Vallejo，Six Flags Discovery Kingdom（1001 Fairgrounds Dr）。",
+    "journalEn": "Six Flags Discovery Kingdom, 1001 Fairgrounds Dr, Vallejo, California.",
+    "category": "Experiences",
     "done": true
   },
   {
